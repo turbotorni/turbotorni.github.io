@@ -1,4 +1,3 @@
-%# turbotorni.github.io
 # Project Reports
 
 ## [Deep Learning: Physics-Informed Neural Networks](https://turbotorni.github.io/Deep_learning_PINN_report.pdf)
